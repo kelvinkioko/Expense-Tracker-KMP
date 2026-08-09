@@ -33,7 +33,7 @@ fun App() {
 
         Column(
             modifier = Modifier
-                .background(MaterialTheme.colorScheme.primaryContainer)
+                .background(MaterialTheme.colorScheme.background)
                 .safeContentPadding()
                 .fillMaxSize(),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -59,7 +59,8 @@ fun App() {
                         style = TextStyle(
                             fontFamily = montserrat,
                             fontWeight = FontWeight.Medium,
-                        )
+                        ),
+                        color = MaterialTheme.colorScheme.onBackground,
                     )
                 }
             }
