@@ -12,6 +12,13 @@ This is a Kotlin Multiplatform project targeting Android, iOS.
     Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./shared/src/jvmMain/kotlin)
     folder is the appropriate location.
 
+### Design system
+
+Shared UI styling is provided by `ExpenseTrackerTheme`, including the Montserrat
+font family, Material 3 typography, light and dark colors, shapes, and spacing
+tokens. See the [design system documentation](./shared/src/commonMain/kotlin/com/kmp/expensetracker/designsystem/README.md)
+for usage examples and contribution guidelines.
+
 ### Running the apps
 
 Use the run configurations provided by the run widget in your IDE's toolbar. You can also use these commands and options:
